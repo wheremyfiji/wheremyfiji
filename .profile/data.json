@@ -1,6 +1,6 @@
 {
- "key": "97b65b26",
- "stars": 205,
+ "key": "780aec46",
+ "stars": 204,
  "contributions": 22,
  "repos": 2,
  "followers": 14,
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 13,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 14,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -143,8 +106,21 @@
    {
     "c": 0,
     "day": 28,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -157,7 +133,7 @@
    "url": "https://github.com/wheremyfiji/ShikiWatch",
    "text": "Unofficial mobile and desktop application for Shikimori",
    "fork": false,
-   "stars": 205,
+   "stars": 204,
    "language": "Dart",
    "topics": [
     "android",
@@ -176,7 +152,7 @@
    "url": "https://github.com/wheremyfiji/ShikiWatch",
    "text": "Unofficial mobile and desktop application for Shikimori",
    "fork": false,
-   "stars": 205,
+   "stars": 204,
    "language": "Dart",
    "topics": [
     "android",
