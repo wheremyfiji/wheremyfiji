@@ -1,6 +1,6 @@
 {
- "key": "3c6d1009",
- "stars": 206,
+ "key": "bab15ca7",
+ "stars": 207,
  "contributions": 23,
  "repos": 2,
  "followers": 14,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -145,7 +149,7 @@
    "url": "https://github.com/wheremyfiji/ShikiWatch",
    "text": "Unofficial mobile and desktop application for Shikimori",
    "fork": false,
-   "stars": 206,
+   "stars": 207,
    "language": "Dart",
    "topics": [
     "android",
@@ -164,7 +168,7 @@
    "url": "https://github.com/wheremyfiji/ShikiWatch",
    "text": "Unofficial mobile and desktop application for Shikimori",
    "fork": false,
-   "stars": 206,
+   "stars": 207,
    "language": "Dart",
    "topics": [
     "android",
