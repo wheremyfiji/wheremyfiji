@@ -1,5 +1,5 @@
 {
- "key": "ad788347",
+ "key": "dcc4f226",
  "stars": 208,
  "contributions": 23,
  "repos": 2,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
