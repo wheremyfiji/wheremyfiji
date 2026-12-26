@@ -1,6 +1,6 @@
 {
- "key": "dcc4f226",
- "stars": 208,
+ "key": "5b093ec4",
+ "stars": 209,
  "contributions": 23,
  "repos": 2,
  "followers": 14,
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
@@ -153,7 +157,7 @@
    "url": "https://github.com/wheremyfiji/ShikiWatch",
    "text": "Unofficial mobile and desktop application for Shikimori",
    "fork": false,
-   "stars": 208,
+   "stars": 209,
    "language": "Dart",
    "topics": [
     "android",
@@ -172,7 +176,7 @@
    "url": "https://github.com/wheremyfiji/ShikiWatch",
    "text": "Unofficial mobile and desktop application for Shikimori",
    "fork": false,
-   "stars": 208,
+   "stars": 209,
    "language": "Dart",
    "topics": [
     "android",
