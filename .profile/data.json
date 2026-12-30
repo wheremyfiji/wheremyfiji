@@ -1,5 +1,5 @@
 {
- "key": "4095a585",
+ "key": "51272caf",
  "stars": 209,
  "contributions": 10,
  "repos": 2,
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
